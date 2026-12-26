@@ -29,6 +29,7 @@ All prices listed are USD (United States Dollar).
   - [Restream](#restream)
   - [Spark](#spark)
   - [SketchUp](#sketchup)
+  - [TextExpander](#textexpander)
   - [Unity](#unity)
 - [Sass/Pass Alternatives](#saaspaas-alternatives)
   - [ERPs](#erps)
@@ -192,6 +193,10 @@ This software does have a perpetual license but encourages you to purchase a sub
 ### SketchUp
 
 (see _Maya_)
+
+### TextExpander
+
+- [Slashtype](https://slashtype.co/pricing) (Free for 20 snippets; $39 once for unlimited)
 
 ### Unity
 
