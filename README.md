@@ -94,6 +94,7 @@ All prices listed are USD (United States Dollar).
 - [GIMP](https://www.gimp.org/) (Free)
 - [Krita](https://krita.org) (Free)
 - [Luminar](https://skylum.com/luminar) ($199, "Lifetime")
+- [Moko](https://cubebrush.co/moko) (~~$59.99~~ $39.99 launch price until 01/15/27, "Lifetime")
 - [Pixelmator Pro](https://www.pixelmator.com/pro/) ($49.99, macOS/iPadOS only)
 - [Procreate](https://procreate.com/ipad) ($12.99, iPadOS only)
 - [Rebelle](https://www.escapemotions.com/products/rebelle/about) ($89.99, "Pro" for $149.99)
