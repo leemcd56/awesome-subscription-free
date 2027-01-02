@@ -30,6 +30,7 @@ All prices listed are USD (United States Dollar).
   - [Restream](#restream)
   - [Spark](#spark)
   - [SketchUp](#sketchup)
+  - [TeamViewer](#teamviewer)
   - [TextExpander](#textexpander)
   - [Unity](#unity)
 - [Sass/Pass Alternatives](#saaspaas-alternatives)
@@ -200,6 +201,10 @@ This software does have a perpetual license but encourages you to purchase a sub
 ### SketchUp
 
 (see _Maya_)
+
+### TeamViewer
+
+- [FineDot](https://finedot.app/) - Native Apple Silicon Mac-to-Mac remote desktop ($24 Personal / $59 Team one-time purchase, unlimited free hosts).
 
 ### TextExpander
 
